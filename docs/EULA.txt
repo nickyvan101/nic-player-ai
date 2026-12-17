@@ -1,6 +1,6 @@
 ﻿Nic Player 使用者授權合約（EULA）
 
-版本：1.2.3（2026-12-05 完全免費）
+版本：1.2.4（2026-12-17 完全免費）
 日期：2026-12-05
 
 重要：安裝或使用 Nic Player（以下稱「本軟體」）前，請先閱讀本合約。安裝、複製或使用本軟體，即表示您同意本合約。若不同意，請勿安裝並刪除本軟體。
@@ -21,10 +21,10 @@
 5. 您應自行確認所播放、下載、錄製或投放的內容已取得合法權利。
 
 三、第三方元件與授權
-1. 本軟體使用 Electron／Chromium、ffmpeg、mpv、yt-dlp、AirPlay helper、whisper.cpp、llama.cpp、CUDA runtime、AI 模型及其他開源或第三方元件。
+1. 本軟體使用 Electron／Chromium、ffmpeg、mpv、yt-dlp、AirPlay helper、CrispASR、llama.cpp、CUDA runtime、AI 模型及其他開源或第三方元件。
 2. 相關授權名稱與完整授權全文隨程式提供於安裝目錄的 docs/licenses；實際清單以該目錄為準。
 3. ffmpeg、mpv 等 GPL／LGPL 元件以獨立執行檔提供，其原始碼與授權資訊依各該授權條款辦理。
-4. AI 模型（例如 Whisper、Qwen、Silero）與 CUDA runtime 受其各自授權條款約束；您應在使用前確認並遵守該等條款。
+4. AI 模型（例如 Cohere Transcribe 2、Qwen、Silero）與 CUDA runtime 受其各自授權條款約束；您應在使用前確認並遵守該等條款。
 
 四、AI 功能與網路
 1. AI 字幕、語音辨識與翻譯預設在本機執行；首次使用時可能需要連線下載引擎與模型，檔案大小可達數 GB。
@@ -56,4 +56,4 @@
 網站：https://www.101worlds.com/
 客服與使用問題請透過上開網站聯絡。
 
-本合約版本 1.2.3（完全免費），自 2026-12-05 起適用。
+本合約版本 1.2.4（完全免費），自 2026-12-17 起適用。
