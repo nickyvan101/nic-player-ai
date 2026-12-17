@@ -53,15 +53,16 @@
 | 元件 | 授權 | 說明 |
 |---|---|---|
 | yt-dlp 2026.08.19 | Unlicense（公眾領域） | 影片下載引擎；內含 Python 執行期等依其官方發行授權（PSF 等） |
-| SDL2（隨 whisper 建置附帶之 SDL2.dll） | zlib | SDL 函式庫 |
 
 ### AI 引擎與模型
 | 元件 | 授權 |
 |---|---|
-| whisper.cpp（含 CPU／CUDA 版引擎） | MIT |
+| CrispASR（含 CPU／CUDA 版引擎） | MIT |
 | llama.cpp／ggml（含 CPU／CUDA 版引擎） | MIT |
-| Whisper large-v3 模型權重（OpenAI 官方 ggml 檔） | **Apache-2.0**（OpenAI 模型頁標示；本產品使用 ggerganov/whisper.cpp 的 ggml 轉檔。該轉檔 repo 的 metadata 標示 MIT，但原始 OpenAI weights 官方模型卡是 Apache-2.0；為避免授權衝突，應以 Apache-2.0 為主，不能只用 MIT 概括） |
-| Whisper large-v3-turbo 模型權重 | **MIT**（OpenAI 模型頁標示） |
+| Cohere Transcribe 2 模型權重（2B，cstr GGUF q5_k） | **Apache-2.0**（Cohere Labs 模型頁標示；GGUF 轉檔 cstr/cohere-transcribe-2.0-GGUF 亦為 Apache-2.0） |
+| Cohere Transcribe 2 Nano 模型權重（450M，cstr GGUF q5_k） | **Apache-2.0**（Cohere Labs 模型頁標示；GGUF 轉檔 cstr/cohere-transcribe-2.0-nano-GGUF 亦為 Apache-2.0） |
+| ggml（CrispASR 內建） | MIT |
+| OpenBLAS（openblas.dll，CrispASR CPU 版） | BSD-3-Clause |
 | Qwen3-4B-Instruct-2507（GGUF 量化：Unsloth） | Apache-2.0（依授權保留聲明；GGUF by Unsloth） |
 | Silero VAD（模型） | MIT |
 | LLVM OpenMP 執行期（libomp.dll） | Apache-2.0 with LLVM Exception（全文：`LLVM-OpenMP-exception.txt`） |
@@ -85,7 +86,7 @@
 逐項套件、版本、授權與專案位址另見 `PYTHON-NOTICES.txt`。
 
 ### AI 引擎與模型下載包
-AI 引擎 zip（`engine-whisper-*`、`engine-llama-*`）內含 `THIRD-PARTY-NOTICES.txt` 與 `licenses/`（MIT、Apache-2.0、LLVM Exception）。CUDA 版另含 NVIDIA CUDA runtime 與 Microsoft VC++ runtime；NVIDIA EULA／Microsoft 聲明全文隨 Nic Player 安裝於 `docs/licenses/`，並另以 `ai-1.0.0` Release 的 `NVIDIA-CUDA-EULA.txt`／`MICROSOFT-REDISTRIBUTABLES.txt` assets 提供。若直接下載引擎 zip，請一併閱讀 zip 內的 third-party notices 與上述 assets；完整授權清單以安裝後的 `docs/licenses/` 為準。
+AI 引擎 zip（`engine-asr-*`、`engine-llama-*`）內含 `THIRD-PARTY-NOTICES.txt` 與 `licenses/`（MIT、Apache-2.0、LLVM Exception）。CUDA 版另含 NVIDIA CUDA runtime 與 Microsoft VC++ runtime；NVIDIA EULA／Microsoft 聲明全文隨 Nic Player 安裝於 `docs/licenses/`，並另以 `ai-1.0.0` Release 的 `NVIDIA-CUDA-EULA.txt`／`MICROSOFT-REDISTRIBUTABLES.txt` assets 提供。若直接下載引擎 zip，請一併閱讀 zip 內的 third-party notices 與上述 assets；完整授權清單以安裝後的 `docs/licenses/` 為準。
 
 ### Node.js 執行期套件（含巢狀依賴）
 | 元件 | 授權 |
@@ -108,10 +109,9 @@ AI 引擎 zip（`engine-whisper-*`、`engine-llama-*`）內含 `THIRD-PARTY-NOTI
 | 檔案 | 適用元件 |
 |---|---|
 | `MIT.txt` | MIT 類全部元件（含 libffi、Material Icons 以外之 UI 元件） |
-| `Apache-2.0.txt` | Apache-2.0 類全部元件（含 OpenSSL、Qwen、Whisper large-v3、Material Icons） |
+| `Apache-2.0.txt` | Apache-2.0 類全部元件（含 OpenSSL、Qwen、Cohere Transcribe 2、Material Icons） |
 | `BSD-3-Clause.txt` | protobufjs／protobuf runtime／idna／srptools |
 | `MPL-2.0.txt` | certifi |
-| `zlib.txt` | SDL2 |
 | `Unlicense.txt` | yt-dlp |
 | `PSF-2.0.txt` | Python |
 | `GPL-3.0.txt` | FFmpeg／FFprobe |
