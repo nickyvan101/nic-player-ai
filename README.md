@@ -7,11 +7,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nickyvan101/nic-player-ai/releases/download/app-1.3.0/NicPlayer-Setup-1.3.0-x64.exe">
-    <img src="https://img.shields.io/badge/Download_for_Windows-1.3.0-d4af37?style=for-the-badge&logo=windows&logoColor=0b0b0d" alt="Download Nic Player for Windows">
+  <a href="https://github.com/nickyvan101/nic-player-ai/releases/download/app-1.3.1/NicPlayer-Setup-1.3.1-x64.exe">
+    <img src="https://img.shields.io/badge/Download_for_Windows-1.3.1-d4af37?style=for-the-badge&logo=windows&logoColor=0b0b0d" alt="Download Nic Player for Windows">
   </a>
   <a href="https://github.com/nickyvan101/nic-player-ai/releases/latest">
-    <img src="https://img.shields.io/badge/Release_Notes-1.3.0-24292f?style=for-the-badge" alt="Release notes">
+    <img src="https://img.shields.io/badge/Release_Notes-1.3.1-24292f?style=for-the-badge" alt="Release notes">
   </a>
   <img src="https://img.shields.io/badge/Windows_10_22H2_·_11-x64-0b0b0d?style=flat-square&logo=windows&logoColor=d4af37" alt="Windows 10/11">
   <img src="https://img.shields.io/badge/100%25_Free-No_Ads-d4af37?style=flat-square" alt="Free">
@@ -25,8 +25,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nickyvan101/nic-player-ai/releases/download/app-1.3.0/NicPlayer-Setup-1.3.0-x64.exe">
-    <img src="https://img.shields.io/badge/⬇_立即下載-Nic_Player_1.3.0-d4af37?style=for-the-badge&logoColor=0b0b0d" alt="立即下載">
+  <a href="https://github.com/nickyvan101/nic-player-ai/releases/download/app-1.3.1/NicPlayer-Setup-1.3.1-x64.exe">
+    <img src="https://img.shields.io/badge/⬇_立即下載-Nic_Player_1.3.1-d4af37?style=for-the-badge&logoColor=0b0b0d" alt="立即下載">
   </a>
   <a href="#四個最有感的功能">
     <img src="https://img.shields.io/badge/先看四大功能-24292f?style=for-the-badge" alt="先看四大功能">
@@ -117,6 +117,7 @@ Nic Player 不是把畫面即時壓縮後硬丟到電視，而是先替你把路
 - **本機影片＋網頁影片＋YouTube，一份紀錄**：看過什麼、看到哪裡，全部整合。
 - **自訂標籤頁分類**：電影、影集、教學、待看⋯⋯同一筆可放進多個標籤頁。
 - **接續播放／從頭播放／投放**：從上次位置繼續，或重新開始，不必自己記時間。
+- **編輯紀錄**：可改顯示名稱；網頁影片的同一編輯視窗可改網頁連結（保留播放進度、字幕設定與標籤，換網址會清除舊網站登入資訊）。
 - **每部片記住自己的字幕選擇**：AI／官方 CC／本機字幕／無字幕，下次自動沿用。
 - **匯出／匯入完整備份**：所有設定、全部播放紀錄與進度、標籤頁一起帶走；換電腦也能接續。
 - **多個 Nic Player 共用紀錄**：同一台電腦開多個播放器，播放紀錄與進度同步。
@@ -184,12 +185,12 @@ Nic Player 不是把畫面即時壓縮後硬丟到電視，而是先替你把路
 ## 下載與安裝
 
 <p align="center">
-  <a href="https://github.com/nickyvan101/nic-player-ai/releases/download/app-1.3.0/NicPlayer-Setup-1.3.0-x64.exe">
-    <img src="https://img.shields.io/badge/⬇_下載_Nic_Player_1.3.0-d4af37?style=for-the-badge&logoColor=0b0b0d" alt="下載 Nic Player 1.3.0">
+  <a href="https://github.com/nickyvan101/nic-player-ai/releases/download/app-1.3.1/NicPlayer-Setup-1.3.1-x64.exe">
+    <img src="https://img.shields.io/badge/⬇_下載_Nic_Player_1.3.1-d4af37?style=for-the-badge&logoColor=0b0b0d" alt="下載 Nic Player 1.3.1">
   </a>
 </p>
 
-1. 下載 **[NicPlayer-Setup-1.3.0-x64.exe](https://github.com/nickyvan101/nic-player-ai/releases/download/app-1.3.0/NicPlayer-Setup-1.3.0-x64.exe)**（直接下載安裝程式，不是版本列表頁）。
+1. 下載 **[NicPlayer-Setup-1.3.1-x64.exe](https://github.com/nickyvan101/nic-player-ai/releases/download/app-1.3.1/NicPlayer-Setup-1.3.1-x64.exe)**（直接下載安裝程式，不是版本列表頁）。
 2. 執行安裝；未簽章版本可能出現 Windows SmartScreen「未知的發行者」，選擇「仍要執行」即可。
 3. 第一次使用 AI 字幕時，軟體會引導下載 AI 引擎與模型。
 
