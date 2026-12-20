@@ -7,11 +7,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nickyvan101/nic-player-ai/releases/download/app-1.3.1/NicPlayer-Setup-1.3.1-x64.exe">
-    <img src="https://img.shields.io/badge/Download_for_Windows-1.3.1-d4af37?style=for-the-badge&logo=windows&logoColor=0b0b0d" alt="Download Nic Player for Windows">
+  <a href="https://github.com/nickyvan101/nic-player-ai/releases/download/app-1.3.2/NicPlayer-Setup-1.3.2-x64.exe">
+    <img src="https://img.shields.io/badge/Download_for_Windows-1.3.2-d4af37?style=for-the-badge&logo=windows&logoColor=0b0b0d" alt="Download Nic Player for Windows">
   </a>
   <a href="https://github.com/nickyvan101/nic-player-ai/releases/latest">
-    <img src="https://img.shields.io/badge/Release_Notes-1.3.1-24292f?style=for-the-badge" alt="Release notes">
+    <img src="https://img.shields.io/badge/Release_Notes-1.3.2-24292f?style=for-the-badge" alt="Release notes">
   </a>
   <img src="https://img.shields.io/badge/Windows_10_22H2_·_11-x64-0b0b0d?style=flat-square&logo=windows&logoColor=d4af37" alt="Windows 10/11">
   <img src="https://img.shields.io/badge/100%25_Free-No_Ads-d4af37?style=flat-square" alt="Free">
@@ -25,8 +25,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nickyvan101/nic-player-ai/releases/download/app-1.3.1/NicPlayer-Setup-1.3.1-x64.exe">
-    <img src="https://img.shields.io/badge/⬇_立即下載-Nic_Player_1.3.1-d4af37?style=for-the-badge&logoColor=0b0b0d" alt="立即下載">
+  <a href="https://github.com/nickyvan101/nic-player-ai/releases/download/app-1.3.2/NicPlayer-Setup-1.3.2-x64.exe">
+    <img src="https://img.shields.io/badge/⬇_立即下載-Nic_Player_1.3.2-d4af37?style=for-the-badge&logoColor=0b0b0d" alt="立即下載">
   </a>
   <a href="#四個最有感的功能">
     <img src="https://img.shields.io/badge/先看四大功能-24292f?style=for-the-badge" alt="先看四大功能">
@@ -81,7 +81,7 @@
 - **語音辨識引擎：Cohere Transcribe 2**（1.2.4 起）：中、英、日等 14 種語言，比原本的 Whisper 更準；有 NVIDIA 顯卡用 2B 大模型、沒有顯卡用 450M Nano。
 - **詞級時間＋先切句再翻譯（1.2.5）**：英文、日文等字幕按實際詞時間逐句顯示；翻譯前先切句，減少譯文錯位或似漏譯，譯文仍用同一批原生時間。
 - **模型精度可選（1.2.5）**：設定可選「自動／精準優先／速度優先」；CPU 選精準優先會用完整模型（較慢）。
-- **外部字幕**：在 Nic Player 最上方按「外部字幕」，控制列會出現在螢幕下方；用你原本的瀏覽器播放網頁影片，擷取系統播放聲音在本機即時辨識／翻譯。音訊在獨立 AudioWorklet 執行緒擷取、自動適應底噪；可選「追聲優先」（預設；靜音約0.24秒送、首批最多1.3秒、之後最多1.4秒）或「平衡」（0.30／2.0／2.2秒）。逐句排程不覆蓋前一句；控制列可改顯示方式、字幕大小及節奏並記住上次設定，按「開始」變「翻譯中」再按即停止；翻譯中工具列會自動收起，滑到字幕區再出現。不錄影、不上傳，停止即釋放引擎。
+- **外部字幕**：在 Nic Player 最上方按「外部字幕」，主介面會自動縮小，只留螢幕下方的控制列；字幕區提示「按下開始」即可顯示字幕，按「開始」後提示消失並變「翻譯中」，再按即停止。用你原本的瀏覽器播放網頁影片，擷取系統播放聲音在本機即時辨識／翻譯。音訊在獨立 AudioWorklet 執行緒擷取、自動適應底噪；可選「追聲優先」（預設；靜音約0.24秒送、首批最多1.3秒、之後最多1.4秒）或「平衡」（0.30／2.0／2.2秒）。逐句排程不覆蓋前一句；控制列可改顯示方式、字幕大小及節奏並記住上次設定；翻譯中工具列會自動收起，滑到字幕區再出現。關閉控制列後恢復主介面；不錄影、不上傳，停止即釋放引擎。
 - **原文／譯文自由切換**：雙語、僅譯文、僅原文，依觀看習慣選擇。
 - **離線在地運算**：影片音訊不上傳；第一次使用時下載 AI 引擎與模型，之後即可重複使用。
 - **字幕就是標準字幕軌**：延遲、字級、顏色、位置與 3D 每眼字幕同步支援。
@@ -139,10 +139,10 @@ Nic Player 不是把畫面即時壓縮後硬丟到電視，而是先替你把路
 紅藍、Half-SBS／Half-TAB、Full-SBS／Full-TAB；自動偵測或手動指定，並可交換左右眼、微調收斂與垂直對齊。
 
 ### 本機影片即時錄影
-看到精彩片段，直接錄下；不必開另一個剪輯軟體。
+看到精彩片段，直接錄下；不必開另一個剪輯軟體。按下「錄影」、停止後直接存到桌面。
 
 ### 一鍵截圖
-無損 PNG，直接存到指定資料夾；看到喜歡的畫面，按一下就好。
+無損 PNG，直接存到桌面；看到喜歡的畫面，按一下就好。播放器的 s 鍵截圖同樣存到桌面。
 
 ### 還有這些
 - **4K／HDR／8K 解碼**、硬體加速、ASS 特效字幕
@@ -185,12 +185,12 @@ Nic Player 不是把畫面即時壓縮後硬丟到電視，而是先替你把路
 ## 下載與安裝
 
 <p align="center">
-  <a href="https://github.com/nickyvan101/nic-player-ai/releases/download/app-1.3.1/NicPlayer-Setup-1.3.1-x64.exe">
-    <img src="https://img.shields.io/badge/⬇_下載_Nic_Player_1.3.1-d4af37?style=for-the-badge&logoColor=0b0b0d" alt="下載 Nic Player 1.3.1">
+  <a href="https://github.com/nickyvan101/nic-player-ai/releases/download/app-1.3.2/NicPlayer-Setup-1.3.2-x64.exe">
+    <img src="https://img.shields.io/badge/⬇_下載_Nic_Player_1.3.2-d4af37?style=for-the-badge&logoColor=0b0b0d" alt="下載 Nic Player 1.3.2">
   </a>
 </p>
 
-1. 下載 **[NicPlayer-Setup-1.3.1-x64.exe](https://github.com/nickyvan101/nic-player-ai/releases/download/app-1.3.1/NicPlayer-Setup-1.3.1-x64.exe)**（直接下載安裝程式，不是版本列表頁）。
+1. 下載 **[NicPlayer-Setup-1.3.2-x64.exe](https://github.com/nickyvan101/nic-player-ai/releases/download/app-1.3.2/NicPlayer-Setup-1.3.2-x64.exe)**（直接下載安裝程式，不是版本列表頁）。
 2. 執行安裝；未簽章版本可能出現 Windows SmartScreen「未知的發行者」，選擇「仍要執行」即可。
 3. 第一次使用 AI 字幕時，軟體會引導下載 AI 引擎與模型。
 
